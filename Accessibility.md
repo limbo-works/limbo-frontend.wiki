@@ -1,1 +1,0 @@
-# WIP - Accessibility (A11y)
