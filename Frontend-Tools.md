@@ -8,6 +8,7 @@ Use what you like. Possibilities include:
 * GitKraken
 * Terminal
 * Github extension for VScode
+* [Git Tower](https://www.git-tower.com/)
 
 ## Terminal 
 Use what you like. Possibilities include:
