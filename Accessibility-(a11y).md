@@ -10,6 +10,8 @@ W.I.P.
 
 ### Where Things get Ridiculous
 
+#### Zoom, Line Height and Word and Letter Spacing
+
 Sites that need to live up to the WCAG 2.1 standards needs elements to be functional and without clipped/missing content or functionality when the site is zoomed in (up to 200% or 400% it seems - need to research) but also when the user uses tools to increase line height, word spacing and/or letter spacing. To test if a page or component works with zoom you can use the browser's zoom tools, but for the CSS-overwrites you can use following snippet saved as a bookmark in the browser:
 
 ```
