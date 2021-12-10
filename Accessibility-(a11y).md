@@ -26,6 +26,7 @@ Link cards are something the municipalities often want, and in their most basic 
 
 ```html
 <!-- anatomy of an extreme-case link card -->
+<!-- Note: Don't use this as your base! It's wrong! -->
 <a>
   <img />
   <h2>...</h2>
