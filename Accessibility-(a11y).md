@@ -18,6 +18,28 @@ Sites that need to live up to the WCAG 2.1 standards needs elements to be functi
 javascript:(function()%7B%0A%09document.querySelectorAll('*').forEach(function%20(el)%20%7B%0A%09%09if%20(el.nodeName.toLowerCase()%20%3D%3D%3D%20'p')%20%7B%0A%09%09%09el.style.setProperty('margin-bottom'%2C%20'2em'%2C%20'important')%3B%0A%09%09%7D%0A%09%09el.style.setProperty('line-height'%2C%20'1.5'%2C%20'important')%3B%0A%09%09el.style.setProperty('letter-spacing'%2C%20'0.12em'%2C%20'important')%3B%0A%09%09el.style.setProperty('word-spacing'%2C%20'0.16em'%2C%20'important')%3B%0A%09%7D)%0A%7D)()%3B
 ```
 
-## Making Specific Element Types Accessible
+## Making Specific Element Types and Content Accessible
 
-W.I.P.
+### Link Cards
+
+Link cards are something the municipalities often want, and in their most basic form, they can be setup without much trouble. However, in many situation such cards can give trouble.
+
+#### Are the Link Text Unique?
+
+Especially when it comes to agenda overviews, the content of the link cards will often be the same as other link cards in the same collection, which makes the [link purpose](https://www.w3.org/WAI/WCAG21/quickref/?currentsidebar=%23col_overview&levels=aaa&technologies=smil%2Cpdf%2Cflash%2Csl#link-purpose-in-context) unclear. Two links may not be the exact same.
+
+...
+
+#### Are There Other Links Inside?
+
+Due to the specifications of anchor tags, buttons and some other elements, it is wrongful [parsing](https://www.w3.org/WAI/WCAG21/quickref/?currentsidebar=%23col_overview&levels=aaa&technologies=smil%2Cpdf%2Cflash%2Csl#parsing) to have an anchor tag, button, etc. inside another anchor tag, button, etc..
+
+...
+
+#### Is the Text too Long?
+
+...
+
+#### Is the Text Truncated?
+
+...
