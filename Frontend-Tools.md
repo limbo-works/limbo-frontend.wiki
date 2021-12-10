@@ -40,3 +40,4 @@ Visual Studio Code - (Required)
 ## Misc
 * Limbo Portal Chrome Extension - https://github.com/limbo-works/Limbo-SPA-Chrome-Extension 
 * Vue Devtools - https://chrome.google.com/webstore/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd
+* SiteImprove Chrome Extension - https://chrome.google.com/webstore/detail/siteimprove-accessibility/djcglbmbegflehmbfleechkjhmedcopn?hl=en
