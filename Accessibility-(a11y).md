@@ -47,20 +47,20 @@ Link cards are something the municipalities often want, and in their most basic 
 </a>
 ```
 #### Issues with the Link Card
-##### Are the Link Text Unique?
+##### Non-unique Link Texts and Descriptions?
 
 Especially when it comes to agenda overviews (like this one on [Roskilde](https://www.roskilde.dk/da-dk/demokrati-og-indflydelse/dagsordener-og-referater/)), the content of the link cards will often be the same as other link cards in the same collection, which makes the [link purpose](https://www.w3.org/WAI/WCAG21/quickref/?currentsidebar=%23col_overview&levels=aaa&technologies=smil%2Cpdf%2Cflash%2Csl#link-purpose-in-context) unclear. Two links may not be the exact same.
 
 To counter this, we always need some way to tell the links apart through the content. If the visible content doesn't give us the means, we need backend to hand over more (invisible) information for the customer to type in (or fetched from the linked page). Such content can then be referred by the link using `aria-describedby`, for example, to widen the context of the link.
 
-##### Are There Other Links Inside?
+##### Nested Links Inside
 
 Due to the specifications of anchor tags, buttons and some other elements, it is wrongful [parsing](https://www.w3.org/WAI/WCAG21/quickref/?currentsidebar=%23col_overview&levels=aaa&technologies=smil%2Cpdf%2Cflash%2Csl#parsing) to have an anchor tag, button, etc. inside another anchor tag, button, etc..
 
-##### Is the Text too Long?
+##### Too Much Information Inside
 
 ...
 
-##### Is the Text Truncated?
+##### Truncated Text
 
 ...
