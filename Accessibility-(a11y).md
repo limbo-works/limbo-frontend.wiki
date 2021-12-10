@@ -1,5 +1,3 @@
-# AA Accessibility
-
 Especially concerning our municipality clients, our solutions needs to live up to AA standards (and thus also level A). A quick-ref for these standards can be found at [w3.org](https://www.w3.org/WAI/WCAG21/quickref/?currentsidebar=%23col_overview&levels=aaa&technologies=smil%2Cpdf%2Cflash%2Csl).
 
 While non-government solutions does not require us to make the accessible, we should strive to make our work generally accessible when possible.
@@ -47,7 +45,7 @@ Link cards are something the municipalities often want, and in their most basic 
 </a>
 ```
 #### Issues with the Link Card
-##### Non-unique Link Texts and Descriptions?
+##### Non-unique Link Texts and Descriptions
 
 Especially when it comes to agenda overviews (like this one on [Roskilde](https://www.roskilde.dk/da-dk/demokrati-og-indflydelse/dagsordener-og-referater/)), the content of the link cards will often be the same as other link cards in the same collection, which makes the [link purpose](https://www.w3.org/WAI/WCAG21/quickref/?currentsidebar=%23col_overview&levels=aaa&technologies=smil%2Cpdf%2Cflash%2Csl#link-purpose-in-context) unclear. Two links may not be the exact same.
 
@@ -62,5 +60,9 @@ Due to the specifications of anchor tags, buttons and some other elements, it is
 ...
 
 ##### Truncated Text
+
+...
+
+### How to Do It
 
 ...
