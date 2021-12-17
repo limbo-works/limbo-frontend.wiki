@@ -66,3 +66,11 @@ Due to the specifications of anchor tags, buttons and some other elements, it is
 ### How to Do It Right
 
 ...
+
+## Tools
+
+### [Accessible Palette](https://accessiblepalette.com/)
+
+A tool that allows you to make accessible color palettes using LCh (which in loose terms is an upgrade to HSL). The tool and approach can be read about in [this article](https://wildbit.com/blog/accessible-palette-stop-using-hsl-for-color-systems).
+
+The tool utilizes [Chroma.js](https://gka.github.io/chroma.js/), which we can use in the frontend as well, if we need to generate or manipulate LCh colors.
