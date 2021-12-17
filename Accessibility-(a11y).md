@@ -16,6 +16,14 @@ Sites that need to live up to the WCAG 2.1 standards needs elements to be functi
 javascript:(function()%7B%0A%09document.querySelectorAll('*').forEach(function%20(el)%20%7B%0A%09%09if%20(el.nodeName.toLowerCase()%20%3D%3D%3D%20'p')%20%7B%0A%09%09%09el.style.setProperty('margin-bottom'%2C%20'2em'%2C%20'important')%3B%0A%09%09%7D%0A%09%09el.style.setProperty('line-height'%2C%20'1.5'%2C%20'important')%3B%0A%09%09el.style.setProperty('letter-spacing'%2C%20'0.12em'%2C%20'important')%3B%0A%09%09el.style.setProperty('word-spacing'%2C%20'0.16em'%2C%20'important')%3B%0A%09%7D)%0A%7D)()%3B
 ```
 
+## Tools
+
+### [Accessible Palette](https://accessiblepalette.com/)
+
+A tool that allows you to make accessible color palettes using LCh (which in loose terms is an upgrade to HSL). The tool and approach can be read about in [this article](https://wildbit.com/blog/accessible-palette-stop-using-hsl-for-color-systems).
+
+The tool utilizes [Chroma.js](https://gka.github.io/chroma.js/), which we can use in the frontend as well, if we need to generate or manipulate LCh colors.
+
 ## Making Specific Element Types and Content Accessible
 
 ### Link Cards
@@ -66,11 +74,3 @@ Due to the specifications of anchor tags, buttons and some other elements, it is
 ### How to Do It Right
 
 ...
-
-## Tools
-
-### [Accessible Palette](https://accessiblepalette.com/)
-
-A tool that allows you to make accessible color palettes using LCh (which in loose terms is an upgrade to HSL). The tool and approach can be read about in [this article](https://wildbit.com/blog/accessible-palette-stop-using-hsl-for-color-systems).
-
-The tool utilizes [Chroma.js](https://gka.github.io/chroma.js/), which we can use in the frontend as well, if we need to generate or manipulate LCh colors.
