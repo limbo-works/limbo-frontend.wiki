@@ -16,6 +16,12 @@ Projects start from the [nuxt-boilerplate (1.0+)](https://github.com/limbo-works
 
 ## Vue 2 and SCSS
 
+Projects start from the [Spa 2 - Boilerplate](https://bitbucket.org/skybrud/spa-2-boilerplate/src/master/)(find and insert best example here).
+
+### BEM
+Sometime during this era we moved to using BEM naming conventions in our styling to avoid CSS reaching things it shouldn't reach.
+Read about BEM on [getbem.com](http://getbem.com/naming/).
+
 ## Vue 2 and SCSS | Page markup living primarily in the backend
 
 ## AngularJS and SCSS | Page markup living primarily in the backend
