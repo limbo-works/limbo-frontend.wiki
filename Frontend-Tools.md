@@ -29,7 +29,7 @@ Visual Studio Code - (Required)
 * Prettier - https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode
 * ESLint - https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint
 * EditorConfig - https://marketplace.visualstudio.com/items?itemName=EditorConfig.EditorConfig
-
+* Auto Timestamp - https://marketplace.visualstudio.com/items?itemName=lpubsppop01.vscode-auto-timestamp
 
 ### Encouraged
 * dotENV - https://marketplace.visualstudio.com/items?itemName=mikestead.dotenv
