@@ -18,7 +18,7 @@ One example of this is [7540to - Tønder Kommune](https://github.com/limbo-works
 ## 2020: Vue 2 and SCSS
 
 Projects start from the [Spa 2 - Boilerplate](https://bitbucket.org/skybrud/spa-2-boilerplate/src/master/).  
-One of the last examples of these is[7244ha - Haderslev Kommune](https://github.com/limbo-works/haderslev-kommune-website-umbraco-7).
+One of the last examples of these is [7244ha - Haderslev Kommune](https://github.com/limbo-works/haderslev-kommune-website-umbraco-7).
 
 
 ## 2017: Vue 2 and SCSS
