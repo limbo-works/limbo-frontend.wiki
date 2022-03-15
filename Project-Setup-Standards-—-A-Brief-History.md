@@ -13,10 +13,13 @@ Projects start from the [nuxt-boilerplate (1.0+)](https://github.com/limbo-works
 **Important:** Some of the first projects of this era has shown to be very sluggish to build, as we were figuring out Tailwind and too many utilities were generated.
 
 ## 2020: Nuxt 2 and SCSS
+One example of this is [7540to - Tønder Kommune](https://github.com/limbo-works/toender-kommune-website-umbraco-8) 
 
 ## 2020: Vue 2 and SCSS
 
-Projects start from the [Spa 2 - Boilerplate](https://bitbucket.org/skybrud/spa-2-boilerplate/src/master/)(find and insert best example here).
+Projects start from the [Spa 2 - Boilerplate](https://bitbucket.org/skybrud/spa-2-boilerplate/src/master/).
+One of the last examples of these is[7244ha - Haderslev Kommune](https://github.com/limbo-works/haderslev-kommune-website-umbraco-7).
+
 
 ## 2017: Vue 2 and SCSS
 
@@ -25,4 +28,14 @@ Projects start from the [Spa 2 - Boilerplate](https://bitbucket.org/skybrud/spa-
 Sometime during this era we moved to using BEM naming conventions in our styling to avoid CSS reaching things it shouldn't reach.
 Read about BEM on [getbem.com](http://getbem.com/naming/).
 
-## AngularJS and SCSS | Page markup living primarily in the backend
+## AngularJS and SCSS | Page markup living primarily in the backend.
+The wild west of our projects. These come in many flavors. The Html output of these sites live in Cshtml files in the /dev/web/ folder. There are i many cases a markup folder with a lot of html files. These were used at the time of development for the frontenders to generate the markup they wanted the backend to setup. These are not used any more since many of them has been outdated by small changes implemented in straight in the cshtml files. 
+Some Angular directives injects it's own html from templates, typically searches. These files are plain html files in the script folder. 
+
+A feature of many of these is that the "subsites" inherit styling and html from the "main" solution. To "build" for development these use grunt and then a webproxy like charles to change the styles and script files. To get changes to CShtml files to show up you will need to run windows and have the solution built in Visual studio. 
+
+These are some of the sites that are still actively developed: 
+[6410ve - Vejle Kommune](https://github.com/limbo-works/Vejle-Kommune-Website-Umbraco-7)
+[5692da - DC intra](https://github.com/limbo-works/danish-crown-intranet-umbraco-7)
+[5056aa - Aabenraa Kommune](https://github.com/limbo-works/aabenraa-kommune-website-umbraco-7)
+
