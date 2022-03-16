@@ -8,20 +8,20 @@ Projects start from the [nuxt-boilerplate (5.0+)](https://github.com/limbo-works
 
 ## 2021: Nuxt 2 and Tailwind 1
 
-Projects start from the [nuxt-boilerplate (1.0+)](https://github.com/limbo-works/nuxt-boilerplate)(find and insert best example here).
+Projects start from the [nuxt-boilerplate (2.0+)](https://github.com/limbo-works/nuxt-boilerplate)(find and insert best example here).
 
 **Important:** Some of the first projects of this era has shown to be very sluggish to build, as we were figuring out Tailwind and too many utilities were generated.
 
 ## 2020: Nuxt 2 and SCSS
+
+Projects start from the [nuxt-boilerplate (1.0+)](https://github.com/limbo-works/nuxt-boilerplate)(find and insert best example here).
+
 One example of this is [7540to - Tønder Kommune](https://github.com/limbo-works/toender-kommune-website-umbraco-8) 
 
-## 2020: Vue 2 and SCSS
+## 2017: Vue 2 and SCSS
 
 Projects start from the [Spa 2 - Boilerplate](https://bitbucket.org/skybrud/spa-2-boilerplate/src/master/).  
 One of the last examples of these is [7244ha - Haderslev Kommune](https://github.com/limbo-works/haderslev-kommune-website-umbraco-7).
-
-
-## 2017: Vue 2 and SCSS
 
 ### 2019: BEM Naming Conventions
 
