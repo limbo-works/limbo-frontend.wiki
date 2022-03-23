@@ -4,7 +4,7 @@ This document seeks to give a shallow overview of how our frontend structure has
 
 ## 2022: Nuxt 2 and Tailwind 2 + Limbo Citi Baseline split from other projects
 
-Projects start from the [nuxt-boilerplate (5.0+)](https://github.com/limbo-works/nuxt-boilerplate)(no examples yet) and municipalities start from the [Limbo-Citi-Baseline-Frontend (1.0+)](https://github.com/limbo-works/Limbo-Citi-Baseline-Frontend) (for example [Slagelse Kommune](https://github.com/limbo-works/Slagelse-Kommune-Website-Umbraco-9)).
+Projects start from the [nuxt-boilerplate (5.0+)](https://github.com/limbo-works/nuxt-boilerplate)(no examples yet) and municipalities start from the [Limbo-Citi-Frontend-Boilerplate (1.0+)](https://github.com/limbo-works/Limbo-Citi-Frontend-Boilerplate) (for example [Slagelse Kommune](https://github.com/limbo-works/Slagelse-Kommune-Website-Umbraco-9)).
 
 ## 2021: Nuxt 2 and Tailwind 1
 
