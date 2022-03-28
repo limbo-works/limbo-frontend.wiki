@@ -1,6 +1,5 @@
-> Note that this is very WIP.
+> @SEMilfred: Note that this is very WIP.
 > The intend is to outline patterns in our programming, to not having to run into the same issues again and again.
-> Author: @SEMilfred
 
 ## Label Classes
 
