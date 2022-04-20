@@ -6,7 +6,9 @@ While non-government solutions does not require us to make the accessible, we sh
 
 ## General Means of Accessibility
 
-W.I.P.
+### Helpful links
+
+* [Understanding non-text contrast](https://www.w3.org/WAI/WCAG21/Understanding/non-text-contrast.html) - a good place for arguments for, and understanding of, which rules apply to contrasting colors in non-text elements.
 
 ### Where Things get Ridiculous
 
