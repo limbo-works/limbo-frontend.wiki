@@ -1,7 +1,7 @@
 **May be used now**
 When a feature is.... (describe the criteria)
 
-* `:where()` CSS pseudo selector, [available across the board](https://developer.mozilla.org/en-US/docs/Web/CSS/:where).
+* `:where()` CSS pseudo selector, [available across the board](https://developer.mozilla.org/en-US/docs/Web/CSS/:where#browser_compatibility).
 
 ***
 
