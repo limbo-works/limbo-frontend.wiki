@@ -17,7 +17,7 @@ Buttons, links and more all need labels to be accessible. If a link wraps a text
 * `title`: unless you really need the tooltip that this one grants, don't use this one. `aria-label` is the right way to go. The tooltip is almost never necessary, as it doesn't work on touch devices anyway.
 
 > **Note**
-> You should never set both `aria-labelledby` and `aria-label`, but if you do `aria-labelledby` is the value that will be used ([read more here](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Attributes/aria-labelledby#description)). `aria-labelledby` should also take precedence over `<label>`, inner text and everything else.
+> You should never set both `aria-labelledby` and `aria-label`, but if you do `aria-labelledby` is the value that will be used ([read more here](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Attributes/aria-labelledby#description)). `aria-labelledby` should also take precedence over `<label>`, inner text and everything else, although accessibility rules state that any label should include the already existing label/text content of the element - [read more](https://www.w3.org/WAI/WCAG21/quickref/#label-in-name).
 
 > **Warning**
 > Screen readers vary in how they use and implement labeling, so try to make an as clean implementation as possible and don't mix too many different values.
@@ -90,7 +90,6 @@ Due to the specifications of anchor tags, buttons and some other elements, it is
 ##### Too Much Information Inside
 
 If an element's label gets too long, it results in an aria error as well, so too much content inside a link will give issues.
-(not tested) This might be circumvented by using `aria-labelledby` to overwrite the full-content label.
 
 ##### Truncated Text
 
