@@ -10,6 +10,14 @@ Use what you like. Possibilities include:
 * Github extension for VScode
 * [Git Tower](https://www.git-tower.com/)
 
+## Node manager
+As you'll be running different versions of node, nvm is needed. 
+Windows: https://github.com/coreybutler/nvm-windows 
+MacOS: https://github.com/nvm-sh/nvm
+
+### Yarn
+https://classic.yarnpkg.com/en/docs/install
+
 ## Terminal 
 Use what you like. Possibilities include:
 
