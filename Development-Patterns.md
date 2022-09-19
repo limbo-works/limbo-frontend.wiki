@@ -1,6 +1,83 @@
 > @SEMilfred: Note that this is very WIP.
 > The intend is to outline patterns in our programming, to not having to run into the same issues again and again.
 
+
+## Styling
+
+By default we use TailwindCSS 2.X to manage our CSS. This can be configured in `~/tailwind.config.js`. By using tailwind a lot of the need for resetting / overwriting default styles is removed and the needed style is easily applied.
+
+[Tailwind docs](https://tailwindcss.com/docs).
+
+If some global styling for e.g. a button needs to be abstracted and made available as reusable css objects the following must be done (buttons example)
+
+1. Create a file `~/assets/{{solution name}}/css/objects/button.css`.
+2. Add import of file in `~/assets/{{solution name}}/css/index.css`
+
+### Syntax in file
+
+```css
+.o-button {
+	/* Baseline styling for all buttons */
+}
+
+.o-button--{variant-name} {
+	/* Variant specific styling */
+}
+
+/**
+ * Simplified example
+ */
+.o-button {
+	padding: 5px 15px;
+	border-radius: 9999px;
+}
+
+.o-button--dark {
+	color: #fff;
+	background-color: #333;
+}
+
+.o-button--dark:hover {
+	color: #333;
+	background-color: transparent;
+	border: 2px solid #333;
+}
+```
+
+### Class name conventions
+
+We use BEM as our naming convention with a minor SMACSS influence as well when we are working with eg. buttons, links and other elements that benefits by being a CSS object.
+
+### _Component classes_
+
+```js
+Components:		`.c-my-component`
+
+BlockList components: 	`.c-block-list-my-component`
+
+Doctype components: 	`.d-my-component`
+
+Layout components: 	`.l-my-component`
+```
+
+### _Other classes_
+
+```js
+Utilities	`.u-name` - Custom single target rule like `.px-{n}` from tailwind.
+
+Scopes		`.s-name` - For targeting nested html with no or little markup control.
+
+Objects		`.o-name` - Custom css components for single targets or small compositions e.g. buttons.
+
+Js handles: 	`.js-name` || `#js-name` - (Only used for JS interaction and not for styling)
+
+Transitions	`.t-name` - Like objects, but only for transition use
+```
+
+---
+
+
+
 ## Label Classes
 
 ### Problem
