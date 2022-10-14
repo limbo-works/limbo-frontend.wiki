@@ -2,7 +2,8 @@
 When a feature is.... (describe the criteria)
 
 * Separate translate, scale, rotate transform properties in CSS, [available across the board](https://caniuse.com/mdn-css_properties_translate).
-* `:where()` CSS pseudo selector, [available across the board](https://developer.mozilla.org/en-US/docs/Web/CSS/:where#browser_compatibility) and now used even in boilerplate.
+* `:is()` CSS pseudo selector, [available across the board](https://developer.mozilla.org/en-US/docs/Web/CSS/:is#browser_compatibility).
+* `:where()` CSS pseudo selector, [available across the board](https://developer.mozilla.org/en-US/docs/Web/CSS/:where#browser_compatibility).
 
 ***
 
