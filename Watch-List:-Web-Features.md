@@ -1,6 +1,7 @@
 **May be used now**
 When a feature is.... (describe the criteria)
 
+* Separate translate, scale, rotate transform properties in CSS, [available across the board](https://caniuse.com/mdn-css_properties_translate).
 * `:where()` CSS pseudo selector, [available across the board](https://developer.mozilla.org/en-US/docs/Web/CSS/:where#browser_compatibility) and now used even in boilerplate.
 
 ***
@@ -14,4 +15,3 @@ When a feature is.... (describe the criteria)
 **Far from usable, but cool**
 
 * `:has()` CSS pseudo selector, [available in Safari and on its way in other browsers.](https://developer.mozilla.org/en-US/docs/Web/CSS/:has#browser_compatibility) Probably still a while to wait, but closing in.
-* Separate translate, scale, rotate transform properties in CSS. Coming to Chrome soon, [already in Safari and Firefox](https://caniuse.com/mdn-css_properties_translate). Though still not available in a lot of other browsers.
