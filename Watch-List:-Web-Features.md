@@ -18,3 +18,4 @@ When a feature is.... (describe the criteria)
 
 * `:has()` CSS pseudo selector, [available in Safari and on its way in other browsers.](https://developer.mozilla.org/en-US/docs/Web/CSS/:has#browser_compatibility) Probably still a while to wait, but closing in.
 * Container queries in CSS! [available in Chrome and Safari, but not Firefox.](https://caniuse.com/css-container-queries)
+* CSS trigonometry, [available in Safari and on its way in other browsers.](https://developer.mozilla.org/en-US/docs/Web/CSS/sin#browser_compatibility) Probably within the year, but not right around the corner.
