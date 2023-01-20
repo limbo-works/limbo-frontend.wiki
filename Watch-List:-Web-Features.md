@@ -4,7 +4,7 @@ When a feature is.... (describe the criteria)
 * Separate translate, scale, rotate transform properties in CSS, [available across the board](https://caniuse.com/mdn-css_properties_translate).
 * `:is()` CSS pseudo selector, [available across the board](https://developer.mozilla.org/en-US/docs/Web/CSS/:is#browser_compatibility).
 * `:where()` CSS pseudo selector, [available across the board](https://developer.mozilla.org/en-US/docs/Web/CSS/:where#browser_compatibility).
-* `structuredClone()` for deeply cloning objects, [available across the board](https://developer.mozilla.org/en-US/docs/Web/API/structuredClone#browser_compatibility).
+* `structuredClone()` for deeply cloning objects, [available across the board](https://developer.mozilla.org/en-US/docs/Web/API/structuredClone#browser_compatibility). Read about it on [builder.io](https://www.builder.io/blog/structured-clone).
 
 ***
 
