@@ -1,6 +1,7 @@
 **May be used now**
 When a feature is.... (describe the criteria)
 
+* `@layer` for layering your CSS rules in a project, [available across the board](https://developer.mozilla.org/en-US/docs/Web/CSS/@layer#browser_compatibility). Read about it on [css-tricks](https://css-tricks.com/css-cascade-layers/).
 * Separate translate, scale, rotate transform properties in CSS, [available across the board](https://caniuse.com/mdn-css_properties_translate).
 * `:is()` CSS pseudo selector, [available across the board](https://developer.mozilla.org/en-US/docs/Web/CSS/:is#browser_compatibility).
 * `:where()` CSS pseudo selector, [available across the board](https://developer.mozilla.org/en-US/docs/Web/CSS/:where#browser_compatibility).
