@@ -32,7 +32,7 @@ Visual Studio Code - (Required)
 
 ### Required
 
-* Vetur - https://marketplace.visualstudio.com/items?itemName=octref.vetur
+* Volar - https://marketplace.visualstudio.com/items?itemName=Vue.volar
 * Tailwind CSS IntelliSense - https://marketplace.visualstudio.com/items?itemName=bradlc.vscode-tailwindcss 
 * Prettier - https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode
 * ESLint - https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint
