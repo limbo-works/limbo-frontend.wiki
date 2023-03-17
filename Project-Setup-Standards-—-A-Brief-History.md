@@ -6,6 +6,8 @@ This document seeks to give a shallow overview of how our frontend structure has
 
 Projects start from the [Frontend-Boilerplate](https://github.com/limbo-works/Frontend-Boilerplate)(for example [Danish Crown](https://github.com/limbo-works/danish-crown-internal-websites-umbraco-10)) and municipalities start from (no municipalities started yet so and no boilerplate has been made). Components and other things reused across projects are split out into their own repos and packages, so that they may be updated with a single source of truth. Similarly we use the [Limbo.Nuxt.Core](https://github.com/limbo-works/Limbo.Nuxt.Core) for our base setups which are then used by the boilerplates.
 
+While we still use Umbraco as CMS for most of our solutions, we have started using [Prismic](https://prismic.io/) for smaller sites including our [own website](https://www.limbo.works/).
+
 ## 2022: Nuxt 2 and Tailwind 2 + Limbo Citi Baseline split from other projects
 
 Projects start from the [nuxt-boilerplate (5.0+)](https://github.com/limbo-works/nuxt-boilerplate)(no examples yet) and municipalities start from the [Limbo-Citi-Frontend-Boilerplate (1.0+)](https://github.com/limbo-works/Limbo-Citi-Frontend-Boilerplate) (for example [Slagelse Kommune](https://github.com/limbo-works/Slagelse-Kommune-Website-Umbraco-9)).
